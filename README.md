@@ -30,3 +30,7 @@ The project files, including the dashboard and supporting analysis, are availabl
 
 ## Conclusion
 This project demonstrates the application of data analytics tools to HR data, highlighting how workforce information can be transformed into useful insights for organisational planning and decision-making.
+
+## Dashboard Preview
+
+![Ashlynx Solutions LTD HR Analytics Dashboard](ashlynx-hr-dashboard.png)
