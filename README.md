@@ -5,8 +5,6 @@ This project focuses on analysing Human Resources (HR) data for Ashlynx Solution
 
 ## Tools Used
 - Microsoft Excel
-- SQL
-- Microsoft Power BI
 - Power Query
 - Data Cleaning
 - Data Visualisation
